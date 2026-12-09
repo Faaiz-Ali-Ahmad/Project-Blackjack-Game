@@ -2,7 +2,7 @@
 
 # 🃏 Blackjack: Multiplayer Console Game
 
-**Take on the dealer with friends: betting, balances, a dealer AI and a running leaderboard, all in your terminal.**
+**Take on the dealer with friends: betting, balances, a computer dealer and a running leaderboard, all in your terminal.**
 
 ### [▶ Play it in your browser (GitHub Codespaces)](https://codespaces.new/Faaiz-Ali-Ahmad/Project-Blackjack-Game?quickstart=1)
 
@@ -18,7 +18,7 @@
 - **Multiple players** in one game, each starting with a balance of 100
 - **Betting** with input validation (you can't bet more than you have)
 - **Hit or stand** turns, with automatic **bust** detection
-- **Dealer AI** that draws until it reaches 17, following standard casino rules
+- **Computer dealer** that draws until it reaches 17, following standard casino rules
 - **Ace handling:** aces count as 11 or 1 automatically
 - **Payouts:** wins pay 2×, ties return the bet
 - **Leaderboard** sorted by wins after every round
