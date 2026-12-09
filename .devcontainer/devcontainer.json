@@ -1,0 +1,7 @@
+{
+  "name": "Blackjack (Java)",
+  "image": "mcr.microsoft.com/devcontainers/java:21",
+  "postCreateCommand": "javac -d out src/ca/sheridancollege/project/*.java",
+  "postAttachCommand": "echo '\\n🃏 Type:  java -cp out ca.sheridancollege.project.Main   to start the game\\n'",
+  "customizations": { "vscode": { "extensions": ["vscjava.vscode-java-pack"] } }
+}

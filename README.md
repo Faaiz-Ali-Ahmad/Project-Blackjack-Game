@@ -1,9 +1,18 @@
-# 🃏 Blackjack: Multiplayer Console Game (Java)
+<div align="center">
+
+# 🃏 Blackjack: Multiplayer Console Game
+
+**Take on the dealer with friends: betting, balances, a dealer AI and a running leaderboard, all in your terminal.**
+
+### [▶ Play it in your browser (GitHub Codespaces)](https://codespaces.new/Faaiz-Ali-Ahmad/Project-Blackjack-Game?quickstart=1)
+
+<sub>Opens a ready-to-play Java environment: no install needed. Sign in to GitHub, wait for it to load, then run the command shown in the terminal.</sub>
 
 [![CodeQL](https://github.com/Faaiz-Ali-Ahmad/Project-Blackjack-Game/actions/workflows/codeql.yml/badge.svg)](https://github.com/Faaiz-Ali-Ahmad/Project-Blackjack-Game/actions/workflows/codeql.yml)
 ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+![OOP](https://img.shields.io/badge/Design-Object--Oriented-7c3aed)
 
-A multiplayer **Blackjack** game for the terminal, built in Java with an object-oriented design. Several players take on the dealer with betting, balances and a running leaderboard.
+</div>
 
 ## ✨ Features
 - **Multiple players** in one game, each starting with a balance of 100
@@ -24,8 +33,8 @@ A multiplayer **Blackjack** game for the terminal, built in Java with an object-
 | `Game` | Game loop: bets → deal → turns → dealer → results |
 | `Main` | Entry point that collects player names |
 
-## 🚀 Run
-Open the project in **NetBeans** and press Run, or use the command line:
+## 🚀 Run locally
+Open the project in **NetBeans** and press Run, or use the command line (Java 17+):
 ```bash
 git clone https://github.com/Faaiz-Ali-Ahmad/Project-Blackjack-Game
 cd Project-Blackjack-Game
@@ -35,3 +44,11 @@ java -cp out ca.sheridancollege.project.Main
 
 ## 👥 Team
 Built as a team project at Sheridan College by **Faaiz Ali Ahmad**, Sambhav Arora, Akshat Sharma and Maximilian Dabski.
+
+---
+
+<div align="center">
+
+Made by **[Faaiz Ali Ahmad](https://github.com/Faaiz-Ali-Ahmad)** · [Portfolio](https://faaiz-ali-ahmad-portfolio.vercel.app) · [Pixel room](https://faaiz-ali-ahmad.github.io/) · [LinkedIn](https://www.linkedin.com/in/faaiz-ali-ahmad/) · [Let's collaborate](https://faaiz-ali-ahmad.github.io/Faaiz-Ali-Ahmad/)
+
+</div>
